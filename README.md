@@ -12,12 +12,12 @@
 [l](IMG_3264.jpeg)
 [m](IMG_3265.jpeg)
 [n](IMG_3266.jpeg)
-[o](IMG_3267.png)
-[p](IMG_3268.png)
-[q](IMG_3269.png)
-[r](IMG_3225.png)
-[s](IMG_3226.png)
-[t](IMG_3227.png)
+[o](IMG_3267.jpeg)
+[p](IMG_3268.jpeg)
+[q](IMG_3269.jpeg)
+[r](IMG_3225.jpeg)
+[s](IMG_3226.jpeg)
+[t](IMG_3227.jpeg)
 
 しまむら
 
