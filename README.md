@@ -1,6 +1,6 @@
 
-[b](IMG_3346.jpeg)
-[c](IMG_3357.jpeg)
+[b](IMG_3352.jpeg)
+[c](IMG_3344.jpeg)
 [d](IMG_3353.jpeg)
 [e](IMG_3366.jpeg)
 [f](IMG_3258.jpeg)
